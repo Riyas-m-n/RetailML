@@ -1,0 +1,21 @@
+{
+    "total_rows": 1067371,
+    "total_columns": 10,
+    "duplicate_rows": 12133,
+    "missing_customer_ids": 243007,
+    "missing_descriptions": 4382,
+    "missing_invoice_dates": 0,
+    "cancellation_invoice_rows": 19494,
+    "negative_quantity_rows": 22950,
+    "negative_price_rows": 5,
+    "zero_quantity_rows": 0,
+    "net_revenue": 19287250.56799999,
+    "positive_line_revenue": 20972968.137999985,
+    "negative_line_revenue": -1685717.5699999998,
+    "earliest_invoice_date": "2009-12-01 07:45:00",
+    "latest_invoice_date": "2011-12-09 12:50:00",
+    "worksheet_counts": {
+        "Year 2010-2011": 541910,
+        "Year 2009-2010": 525461
+    }
+}

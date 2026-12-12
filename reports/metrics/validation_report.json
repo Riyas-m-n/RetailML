@@ -1,0 +1,72 @@
+{
+    "generated_at": "2026-12-12T09:57:57.033098+05:30",
+    "project": "RetailML",
+    "source_dataset": {
+        "rows": 1067371,
+        "columns": 10,
+        "missing_customer_ids": 243007,
+        "missing_descriptions": 4382,
+        "exact_duplicate_rows": 12133,
+        "date_start": "2009-12-01 07:45:00",
+        "date_end": "2011-12-09 12:50:00",
+        "revenue": 19287250.57
+    },
+    "classified_dataset": {
+        "rows": 1067371,
+        "revenue": 19287250.57,
+        "transaction_summary": {
+            "Bad debt adjustment": {
+                "records": 6,
+                "revenue": -147614.08
+            },
+            "Cancellation or return": {
+                "records": 18724,
+                "revenue": -1087888.83
+            },
+            "Manual charge": {
+                "records": 1426,
+                "revenue": -82781.27
+            },
+            "Missing description": {
+                "records": 4382,
+                "revenue": 0.0
+            },
+            "Positive merchandise transaction": {
+                "records": 1037466,
+                "revenue": 20170546.28
+            },
+            "Postage": {
+                "records": 3559,
+                "revenue": 434988.47
+            },
+            "Zero-value negative adjustment": {
+                "records": 768,
+                "revenue": 0.0
+            },
+            "Zero-value positive adjustment": {
+                "records": 1040,
+                "revenue": 0.0
+            }
+        }
+    },
+    "analytical_dataset_counts": {
+        "sales": 1037466,
+        "returns_adjustments": 20538,
+        "charges": 4985,
+        "missing_descriptions": 4382
+    },
+    "expected_dataset_counts": {
+        "sales": 1037466,
+        "returns_adjustments": 20538,
+        "charges": 4985,
+        "missing_descriptions": 4382
+    },
+    "revenue_difference": 0.0,
+    "validation_checks": {
+        "source_and_classified_row_counts_match": true,
+        "revenue_reconciliation_passed": true,
+        "analytical_datasets_cover_all_records": true,
+        "analytical_dataset_counts_match_classification": true
+    },
+    "overall_status": "PASSED"
+}

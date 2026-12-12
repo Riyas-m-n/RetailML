@@ -1,0 +1,4 @@
+cluster,segment,customers,avg_recency,avg_frequency,avg_monetary,median_monetary
+0,Inactive_Low_Value,2401,374.19,1.54,402.74,310.56
+1,Regular_Customers,2260,106.67,4.36,1531.12,1186.93
+2,High_Value_Active,1201,34.24,19.25,10845.38,5112.97

@@ -1,0 +1,9 @@
+transaction_type,records,revenue
+Bad debt adjustment,6,-147614.08
+Cancellation or return,18724,-1087888.83
+Manual charge,1426,-82781.27
+Missing description,4382,0.0
+Positive merchandise transaction,1037466,20170546.28
+Postage,3559,434988.47
+Zero-value negative adjustment,768,0.0
+Zero-value positive adjustment,1040,0.0

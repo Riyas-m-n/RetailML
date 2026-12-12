@@ -1,0 +1,5 @@
+{
+    "threshold": 0.2915,
+    "selection_metric": "validation_f1",
+    "random_state": 42
+}
