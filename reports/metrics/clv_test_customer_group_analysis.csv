@@ -1,0 +1,3 @@
+actual_group,customers,actual_revenue,predicted_revenue,mean_absolute_error,mean_prediction
+Positive revenue,385,410372.4,322742.84,657.43,838.29
+Zero revenue,641,0.0,90920.21,141.84,141.84
