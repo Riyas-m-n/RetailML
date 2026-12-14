@@ -1,0 +1,49 @@
+{
+  "source_rows": 1037466,
+  "administrative_rows_excluded": 78,
+  "model_rows": 1037388,
+  "training_sample_size": 200000,
+  "isolation_forest_anomalies": 21026,
+  "isolation_forest_anomaly_rate_percent": 2.0268,
+  "iqr_anomalies": 338569,
+  "iqr_anomaly_rate_percent": 32.6367,
+  "overlap_between_methods": 20566,
+  "union_anomalies": 339029,
+  "iqr_feature_details": {
+    "log_quantity": {
+      "q1": 0.6931471805599453,
+      "q3": 2.4849066497880004,
+      "lower_fence": -1.9944920232821373,
+      "upper_fence": 5.1725458536300835,
+      "flagged_rows": 5644
+    },
+    "log_unit_price": {
+      "q1": 0.8109302162163288,
+      "q3": 1.6351056591826783,
+      "lower_fence": -0.42533294823319556,
+      "upper_fence": 2.871368823632203,
+      "flagged_rows": 11431
+    },
+    "log_line_revenue": {
+      "q1": 1.589235205116581,
+      "q3": 2.928523523860541,
+      "lower_fence": -0.4196972729993589,
+      "upper_fence": 4.93745600197648,
+      "flagged_rows": 16477
+    },
+    "log_invoice_total_revenue": {
+      "q1": 5.694405312843604,
+      "q3": 7.121438219510729,
+      "lower_fence": 3.5538559528429166,
+      "upper_fence": 9.261987579511416,
+      "flagged_rows": 22416
+    },
+    "price_vs_product_median": {
+      "q1": 1.0,
+      "q3": 1.0,
+      "lower_fence": 1.0,
+      "upper_fence": 1.0,
+      "flagged_rows": 326706
+    }
+  }
+}

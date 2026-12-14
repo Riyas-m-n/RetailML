@@ -1,0 +1,4 @@
+method,rows_evaluated,anomalies_flagged,anomaly_rate_percent
+IQR_baseline,1037388,338569,32.63667981507401
+Isolation_Forest,1037388,21026,2.0268212086509583
+Union_of_methods,1037388,339029,32.681021951285345
