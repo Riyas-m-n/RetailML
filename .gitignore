@@ -16,3 +16,5 @@ mlruns/
 *.pth
 logs/*
 .ipynb_checkpoints/
+
+src/retailml_platform.egg-info/
