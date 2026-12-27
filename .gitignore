@@ -18,3 +18,15 @@ logs/*
 .ipynb_checkpoints/
 
 src/retailml_platform.egg-info/
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
