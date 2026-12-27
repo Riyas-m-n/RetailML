@@ -28,7 +28,7 @@ The project covers:
 | [04](notebooks/04_customer_segmentation.ipynb) | Customer Segmentation | RFM analysis and K-Means clustering |
 | [05](notebooks/05_sales_forecasting.ipynb) | Sales Forecasting | Daily revenue prediction |
 | [06](notebooks/06_customer_value_prediction.ipynb) | Customer Value Prediction | 90-day future revenue estimation |
-| [07](notebooks/07_product_recommendation.ipynb) | Product Recommendation | Content-based recommendations using TF-IDF |
+| [07](notebooks/07_product_recommendation.ipynb) | Product Recommendation | TF-IDF item-based collaborative filtering |
 | [08](notebooks/08_anomaly_detection.ipynb) | Anomaly Detection | Unusual transaction pattern identification |
 | [09](notebooks/09_customer_review_sentiment_analysis.ipynb) | Sentiment Analysis | Traditional machine learning for review classification |
 | [10](notebooks/10_deep_learning_sentiment.ipynb) | Deep Learning NLP | BiLSTM sentiment classification |
@@ -42,8 +42,8 @@ Customer retention prediction is documented separately in [CHURN_MODEL_REPORT.md
 | Customer Segmentation | K-Means | Silhouette: 0.3492 |
 | Churn Prediction | Random Forest | Test F1: 0.8023 |
 | Sales Forecasting | XGBoost | WAPE: 29.51% |
-| Customer Value Prediction | XGBoost Regressor | WAPE: 83.83% |
-| Product Recommendation | TF-IDF | Precision@10: 0.0553 |
+| Customer Value Prediction | Two-stage Random Forest + XGBoost | WAPE: 83.83% |
+| Product Recommendation | TF-IDF Item-Based CF | Precision@10: 0.0553 |
 | Anomaly Detection | Isolation Forest | 2.03% flagged |
 | Sentiment Analysis | Linear SVM | Test F1: 0.9787 |
 | Deep Learning Sentiment | BiLSTM | Test F1: 0.9705 |

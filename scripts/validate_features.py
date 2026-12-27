@@ -1,7 +1,9 @@
 ﻿import pandas as pd
 
-customer = pd.read_parquet("data/processed/customer_features.parquet")
-product = pd.read_parquet("data/processed/product_features.parquet")
+from retailml_config import PROCESSED_DATA_DIR
+
+customer = pd.read_parquet(PROCESSED_DATA_DIR / "customer_features.parquet")
+product = pd.read_parquet(PROCESSED_DATA_DIR / "product_features.parquet")
 
 print("========== CUSTOMER VALIDATION ==========")
 print("Rows:", len(customer))

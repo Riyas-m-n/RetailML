@@ -19,3 +19,4 @@ lightgbm
 joblib
 requests
 torch
+nbformat
