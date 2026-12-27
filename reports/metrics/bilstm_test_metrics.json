@@ -1,0 +1,13 @@
+{
+    "model": "BiLSTM",
+    "best_epoch": 12,
+    "validation_f1": 0.9696451474989312,
+    "test_accuracy": 0.9488014205386209,
+    "test_precision": 0.9626563028050017,
+    "test_recall": 0.9785297148746135,
+    "test_f1": 0.9705281090289608,
+    "test_roc_auc": 0.965491104328703,
+    "test_pr_auc": 0.9915247723768851,
+    "threshold": 0.5,
+    "test_samples": 6758
+}
